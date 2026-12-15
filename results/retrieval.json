@@ -1,0 +1,26 @@
+{
+  "n_queries": 648,
+  "results": {
+    "bm25": {
+      "recall@10": 0.3178,
+      "mrr@10": 0.3075,
+      "ndcg@10": 0.2514,
+      "recall@100": 0.5593,
+      "ms_per_query": 0.7
+    },
+    "dense": {
+      "recall@10": 0.4492,
+      "mrr@10": 0.4408,
+      "ndcg@10": 0.3717,
+      "recall@100": 0.6739,
+      "ms_per_query": 83.2
+    },
+    "hybrid_rrf": {
+      "recall@10": 0.451,
+      "mrr@10": 0.4416,
+      "ndcg@10": 0.3689,
+      "recall@100": 0.6982,
+      "ms_per_query": 83.9
+    }
+  }
+}
