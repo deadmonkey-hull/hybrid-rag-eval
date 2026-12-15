@@ -30,6 +30,8 @@ class BM25Index:
     def load(cls, path: Path) -> "BM25Index":
         retriever = bm25s.BM25.load(path, load_corpus=True)
         doc_ids = [row["id"] for row in retriever.corpus]
+        # with a corpus attached retrieve() returns the stored dicts instead of indices
+        retriever.corpus = None
         return cls(retriever, doc_ids)
 
     def search(self, queries: list[str], k: int) -> list[list[tuple[str, float]]]:
