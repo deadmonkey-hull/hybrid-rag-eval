@@ -13,14 +13,28 @@
       "mrr@10": 0.4408,
       "ndcg@10": 0.3717,
       "recall@100": 0.6739,
-      "ms_per_query": 83.2
+      "ms_per_query": 77.6
     },
     "hybrid_rrf": {
       "recall@10": 0.451,
       "mrr@10": 0.4416,
       "ndcg@10": 0.3689,
       "recall@100": 0.6982,
-      "ms_per_query": 83.9
+      "ms_per_query": 78.4
+    },
+    "rerank_bge-reranker-base": {
+      "recall@10": 0.4584,
+      "mrr@10": 0.4489,
+      "ndcg@10": 0.3779,
+      "recall@100": 0.6982,
+      "ms_per_query": 3785.5
+    },
+    "rerank_bge-reranker-v2-m3": {
+      "recall@10": 0.4933,
+      "mrr@10": 0.5223,
+      "ndcg@10": 0.4315,
+      "recall@100": 0.6982,
+      "ms_per_query": 9628.8
     }
   }
 }
