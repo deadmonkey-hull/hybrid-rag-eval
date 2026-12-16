@@ -19,5 +19,9 @@ class Settings(BaseSettings):
     top_k: int = 100
     rrf_k: int = 60
 
+    reranker_model: str = "BAAI/bge-reranker-v2-m3"
+    reranker_max_len: int = 384
+    rerank_candidates: int = 20
+
 
 settings = Settings()
